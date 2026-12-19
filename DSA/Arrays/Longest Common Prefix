@@ -1,0 +1,10 @@
+def longestCommonPrefix(strs):
+        temp = ""
+        for i in range (len(strs[0])):
+            for word in strs:
+                if i >=len(word) or word[i] != strs[0][i]:
+                    return temp
+            temp += strs[0][i]
+        return temp
+strs = ["ab", "a"]
+print(longestCommonPrefix(strs))

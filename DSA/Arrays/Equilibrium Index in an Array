@@ -1,0 +1,17 @@
+nums = [2, 3, -1, 8, 4]
+'''for i in range (len(nums)):
+    a = nums[ :i]
+    b = nums[i+1: ]
+    a = sum(a)
+    b = sum(b)
+    if a == b:
+        print(i)'''
+
+total = sum(nums)
+left = 0
+for i in range (len(nums)):
+    right = total - left - nums[i]
+    if left == right:
+        print(i)
+    else:
+        left += nums[i]
